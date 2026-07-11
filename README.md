@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 MS CSE @ Santa Clara University | SWE Intern @ Google
 ----------------------------------------------------------------------------
 
-Others:
+Experience:
 - Grader @ Santa Clara University (Web Infrastructure, Secure Coding in C/C++, Object Oriented Design, Analysis, and Programming)
 - Full Stack Developer @ SCU HCI Lab -- Systemic Mobile App Reviews
 - Full Stack Mobile Developer @ SCU EPIC Lab -- GoodBuys, Public Transit Hub
