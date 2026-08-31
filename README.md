@@ -6,7 +6,7 @@
 
 ### 💼 (Tech Adjacent) Experience
 
-- **Software Engineer Intern @ Google** — Chrome Remote Desktop ([chromium](https://github.com/chromium/chromium/commits/main/remoting/))
+- **Software Engineer Intern @ Google** — Chrome Remote Desktop ([chromium](https://github.com/chromium/chromium/tree/main/remoting))
 - **Teaching Assistant @ Santa Clara University** — Senior Design I
 - **Grader @ Santa Clara University** — Web Infrastructure, Secure Coding in C/C++, Object-Oriented Design, Analysis, and Programming
 - **Full Stack Developer @ SCU HCI Lab** — Systemic Mobile App Reviews
