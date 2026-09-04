@@ -1,17 +1,9 @@
 <h1 align="left">Hi, I'm Raphael 👋</h1>
 
 **MS CSE @ Santa Clara University | SWE Intern @ Google**
-
 ---
 
-### 💼 (Tech Adjacent) Experience
-
-- **Software Engineer Intern @ Google** — Chrome Remote Desktop ([chromium](https://github.com/chromium/chromium/tree/main/remoting))
-- **Teaching Assistant @ Santa Clara University** — Senior Design I
-- **Grader @ Santa Clara University** — Web Infrastructure, Secure Coding in C/C++, Object-Oriented Design, Analysis, and Programming
-- **Full Stack Developer @ SCU HCI Lab** — Systemic Mobile App Reviews
-- **Full Stack Mobile Developer @ SCU EPIC Lab** — GoodBuys, Public Transit Hub
-- **Software Engineer Intern @ Anritsu** — <!-- confirm exact scope --> MG3691A RF Signal Generator backend and MG3710E VSG prototype
+ Working on Chrome Remote Desktop, feel free to look at the chromium mirror commit history to piece together what i did
 
 ---
 
