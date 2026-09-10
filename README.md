@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Raphael 👋</h1>
+<!-- <h1 align="left">Hi, I'm Raphael 👋</h1>
 
 **MS CSE @ Santa Clara University | SWE Intern @ Google**
 ---
@@ -28,4 +28,4 @@
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/fa1d1254-b69c-4456-97cf-63bd5884c913" width="300" />
-</p>
+</p> -->
