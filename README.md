@@ -1,1 +1,1 @@
-ms cse @ santa clara university | chillin' | incoming @ goog
+ms cse @ santa clara university | incoming @ goog
